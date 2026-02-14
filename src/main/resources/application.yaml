@@ -1,0 +1,14 @@
+spring:
+  application:
+    name: asdsadsad
+  datasource:
+    driver-class-name: org.postgresql.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: create
+
+logging:
+  level:
+    org.hibernate.SQL: debug
+    org.springframework.jdbc.core.JdbcTemplate: debug
